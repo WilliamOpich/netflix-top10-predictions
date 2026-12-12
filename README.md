@@ -75,7 +75,7 @@ Random seeds are fixed (`split_data(seed=0)`, `random_state=42`, `torch.manual_s
 - **William Opich**: data cleaning and joining, report write-up, presentation
 - **John Zhao**: data analysis, modeling and visualizations, results and interpretation
 
-Final project for Machine Learning at the University of Chicago, Autumn 2026. The full report is in [`report.pdf`](report.pdf).
+Final project for *Machine Learning Fundementals: Theory and Practice*,  at the University of Chicago, Autumn 2026. The full report is in [`report.pdf`](report.pdf).
 
 ## Related work
 
