@@ -12,7 +12,7 @@ Netflix publishes its weekly Top 10 movies and TV shows for every country it ope
 
 | Model | Test F1 | Notes |
 |---|---|---|
-| Predict "not charting" for everything | — | RMSE 1.816 on rank; ~92% of rows don't chart |
+| Predict "not charting" for everything | 0.000 | RMSE 1.816 on rank; ~92% of rows don't chart |
 | Charts if it charts in Austria or Switzerland | 0.867 | Hard-coded baseline |
 | Unrestricted decision tree | 0.851 | Train F1 1.000 (overfit) |
 | Depth-1 tree (splits only on Austria) | 0.912 | |
