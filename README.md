@@ -18,7 +18,7 @@ Netflix publishes its weekly Top 10 movies and TV shows for every country it ope
 | Depth-1 tree (splits only on Austria) | 0.912 | |
 | Pruned decision tree (CCP, α = 0.0004) | 0.884 | Selected by CV; depth 3, 4 leaves, AUC 0.962 |
 | Pruned tree, IMDb features only | 0.251 | Top feature: number of IMDb votes |
-| MLP (1 hidden layer, 64 units) | 0.893 | AUC 0.99; top-10 precision 0.818 |
+| MLP (1 hidden layer, 64 units) | 0.893 | AUC 0.99; top-10 precision 0.820 |
 
 Numbers may differ slightly from the course report due to library and data versions.
 
