@@ -4,7 +4,7 @@
 
 Netflix publishes its weekly Top 10 movies and TV shows for every country it operates in. We train ML models to predict whether a title charts in a target country in a given week, using its rankings in other countries that week, its rankings over the previous two weeks, and IMDb metadata.
 
-**Short answer: very predictable, and almost entirely from one or two neighboring markets.** For Germany as an example country, a pruned decision tree that only looks at Austria's chart reaches a test F1 of 0.884, while a tree trained on IMDb metadata alone reaches just 0.245. A similar pattern holds across 26 target countries.
+**Short answer: very predictable, and almost entirely from one or two neighboring markets.** For Germany as an example country, a pruned decision tree that only looks at Austria's chart reaches a test F1 of 0.884, while a tree trained on IMDb metadata alone reaches just 0.251. A similar pattern holds across 26 target countries.
 
 ![Test F1 by target country](figures/f1_by_country.png)
 
@@ -24,7 +24,7 @@ Top-10 precision is the share of the 10 highest-scored titles that actually char
 
 The final tree was chosen by cross-validation rather than test score, which is why the depth-1 tree's slightly higher test F1 doesn't make it the selected model. With only 20 test weeks, a gap of this size is likely within noise.
 
-Across 26 countries, the pruned tree beats the best single-country rule in 22 of 26 cases, but only by a small margin. The single most similar country does most of the work everywhere.
+Across 26 countries, the pruned tree beats the best single-country rule in 22 of 26 cases, usually by a small margin. The single most similar country does most of the work everywhere.
 
 ## Avoiding data leakage
 
@@ -76,7 +76,7 @@ Random seeds are fixed (`split_data(seed=0)`, `random_state=42`, `torch.manual_s
 - **William Opich**: data cleaning and joining, report write-up, presentation
 - **John Zhao**: data analysis, modeling and visualizations, results and interpretation
 
-Final project for *Machine Learning Fundementals: Theory and Practice*,  at the University of Chicago, Autumn 2026. The full report is in [`report.pdf`](report.pdf).
+Final project for *Machine Learning Fundamentals: Theory and Practice*  at the University of Chicago, Autumn 2026. The full report is in [`report.pdf`](report.pdf).
 
 ## Related work
 
