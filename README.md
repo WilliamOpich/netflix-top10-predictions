@@ -17,8 +17,10 @@ Netflix publishes its weekly Top 10 movies and TV shows for every country it ope
 | Unrestricted decision tree | 0.851 | Train F1 1.000 (overfit) |
 | Depth-1 tree (splits only on Austria) | 0.912 | |
 | Pruned decision tree (CCP, α = 0.0004) | 0.884 | Selected by CV; depth 3, 4 leaves, AUC 0.962 |
-| Pruned tree, IMDb features only | 0.245 | Top feature: number of IMDb votes |
+| Pruned tree, IMDb features only | 0.251 | Top feature: number of IMDb votes |
 | MLP (1 hidden layer, 64 units) | 0.893 | AUC 0.99; top-10 precision 0.818 |
+
+Numbers may differ slightly from the course report due to library and data versions.
 
 The final tree was chosen by cross-validation rather than test score, which is why the depth-1 tree's slightly higher test F1 doesn't make it the selected model. With only 20 test weeks, a gap of this size is likely within noise.
 
@@ -41,7 +43,7 @@ The data files are not included in this repo. Please download them from the orig
 - **Netflix Top 10, country-by-country weekly data** (July 2021 – October 2026), from [Kaggle](https://www.kaggle.com/datasets/vidhyaw/netflix-top-10-country-by-country-weekly-data), originally sourced from [Netflix Tudum](https://www.netflix.com/tudum/top10). Download `most-popular_country_weekly.tsv` into `data/`.
 - **IMDb non-commercial datasets** (`title.basics.tsv.gz` and `title.ratings.tsv.gz`), from [datasets.imdbws.com](https://datasets.imdbws.com/). The notebook reads these directly from the web, so no download is needed.
 
-Netflix titles are matched to IMDb by normalized title, category (film/TV), and release year no later than the charting year, taking the most-voted match. This matches 10,764 of 12,308 titles and retains about 95% of chart rows.
+Netflix titles are matched to IMDb by normalized title, category (film/TV), and release year no later than the charting year, taking the most-voted match. This matches 10,770 of 12,286 titles and retains about 95% of chart rows.
 
 ## Running it
 
