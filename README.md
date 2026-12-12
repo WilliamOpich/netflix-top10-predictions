@@ -47,7 +47,7 @@ Netflix titles are matched to IMDb by normalized title, category (film/TV), and 
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook notebooks/netflix_top10.ipynb
+jupyter notebook netflix_top10.ipynb
 ```
 
 Random seeds are fixed (`split_data(seed=0)`, `random_state=42`, `torch.manual_seed(42)`), so results should reproduce.
@@ -58,8 +58,7 @@ Random seeds are fixed (`split_data(seed=0)`, `random_state=42`, `torch.manual_s
 ├── README.md
 ├── report.pdf                 # Full write-up
 ├── requirements.txt
-├── notebooks/
-│   └── netflix_top10.ipynb    # Data cleaning, matching, modeling
+├── netflix_top10.ipynb        # Data cleaning, matching, modeling
 ├── figures/                   # Key plots
 └── data/                      # (not tracked) place Kaggle TSV here
 ```
