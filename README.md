@@ -16,15 +16,15 @@ Netflix publishes its weekly Top 10 movies and TV shows for every country it ope
 | Charts if it charts in Austria or Switzerland | 0.867 | Hard-coded baseline |
 | Unrestricted decision tree | 0.851 | Train F1 1.000 (overfit) |
 | Depth-1 tree (splits only on Austria) | 0.912 | |
-| Pruned decision tree (CCP, α = 0.0004) | 0.884 | Selected by CV; depth 3, 4 leaves, AUC 0.962 |
+| Pruned decision tree (CCP, α = 0.0004) | 0.884 | Selected by CV; depth 3, 4 leaves, AUC 0.962; top-10 precision 0.815 |
 | Pruned tree, IMDb features only | 0.251 | Top feature: number of IMDb votes |
 | MLP (1 hidden layer, 64 units) | 0.893 | AUC 0.99; top-10 precision 0.820 |
 
-Numbers may differ slightly from the course report due to library and data versions.
+Top-10 precision is the share of the 10 highest-scored titles that actually charted, computed separately for films and TV in each test week and then averaged. Numbers may differ slightly from the course report due to library and data versions.
 
 The final tree was chosen by cross-validation rather than test score, which is why the depth-1 tree's slightly higher test F1 doesn't make it the selected model. With only 20 test weeks, a gap of this size is likely within noise.
 
-Across 26 countries, the pruned tree beats the best single-country rule in most cases, but only by a small margin. The single most similar country does most of the work everywhere.
+Across 26 countries, the pruned tree beats the best single-country rule in 22 of 26 cases, but only by a small margin. The single most similar country does most of the work everywhere.
 
 ## Avoiding data leakage
 
